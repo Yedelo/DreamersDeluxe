@@ -2,11 +2,7 @@
 
 ![icon](src/main/resources/assets/dreamersdeluxe/dreamersdeluxe.png)
 
-![Badge](https://img.shields.io/badge/discord-yedel-blue)
-
-![GitHub Release](https://img.shields.io/github/v/release/Yedelo/DreamersDeluxe?label=GitHub%20version)
-
-![Modrinth Version](https://img.shields.io/modrinth/v/zzBOJg4N?label=Modrinth%20version)
+![GitHub Release](https://img.shields.io/github/v/release/Yedelo/DreamersDeluxe?label=GitHub%20version) ![Modrinth Version](https://img.shields.io/modrinth/v/zzBOJg4N?label=Modrinth%20version) ![Badge](https://img.shields.io/badge/discord-yedel-blue)
 
 BedWars features to support the dreamers' lifestyle
 
