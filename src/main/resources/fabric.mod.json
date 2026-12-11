@@ -16,7 +16,7 @@
     ]
   },
   "mixins": [
-    "mixins.${mixinConfig}.dreamersdeluxe.json"
+    "mixins.${mixinConfig}.dreamersdeluxe.json5"
   ],
   "depends": {
     "java": "${java}",

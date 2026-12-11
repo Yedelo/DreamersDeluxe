@@ -155,7 +155,7 @@ tasks {
             register("mixinJava", "JAVA_${javaVersion.majorVersion}")
             register("mixinMin", "0.8")
         }
-        filesMatching(listOf("fabric.mod.json", "mixins.$mixinConfig.$modId.json")) { expand(props) }
+        filesMatching(listOf("fabric.mod.json", "mixins.$mixinConfig.$modId.json5")) { expand(props) }
 
         outputs.upToDateWhen { false }
     }

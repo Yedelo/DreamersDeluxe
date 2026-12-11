@@ -4,8 +4,10 @@
   "client": [
     "AbstractContainerScreenMixin",
     "EquipmentLayerRendererMixin",
+    "ItemStackMixin",
     "ScoreboardRenderingMixin",
-    "ItemStackMixin"
+    //? if >=26.4
+    "SlotWidgetMixin"
   ],
   "minVersion": "${mixinMin}",
   "verbose": true
