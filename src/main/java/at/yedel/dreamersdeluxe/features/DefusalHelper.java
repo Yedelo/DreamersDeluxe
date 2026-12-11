@@ -1,3 +1,5 @@
+//? if modern {
+
 package at.yedel.dreamersdeluxe.features;
 
 
@@ -28,3 +30,4 @@ public class DefusalHelper {
         }
     }
 }
+//?}
