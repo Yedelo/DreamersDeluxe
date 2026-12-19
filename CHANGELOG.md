@@ -1,3 +1,3 @@
-## **1.3.1**
+## **1.3.2**
 
-- Added 26.4 support
+- Added support for Minecraft 26.4.1
